@@ -1,0 +1,44 @@
+---
+title: "Google Shopping Ads Certification Part 2"
+author: "Bhamini Raghuram Pillai"
+date: "2026-08-16"
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+    code-fold: false
+    number-sections: false
+---
+
+## Skillshop Completion Proof
+
+I completed all three Google Skillshop modules required for Part 2:
+
+1.  **Launch Your Retail Strategy**
+2.  **Identify the Right Shopping Campaign Type**
+3.  **Unlock the Power of Performance Max**
+
+The screenshot below shows the completion status for all three required modules.
+
+![Google Skillshop completion proof showing completion of all three required modules](skillshop-completion.png){fig-align="center" width="95%"}
+
+## CPP Farm Store Application Reflection
+
+The Google Shopping Ads modules helped me understand how retail campaigns should be connected to specific business objectives, product priorities, customer needs, and measurable outcomes. For CPP Farm Store, the most appropriate retail campaign objective is to increase gift purchases while also driving qualified traffic to the Shopify store and supporting in-store and pickup activity. This fits our existing campaign plan because the main opportunity is to make CPP Farm Store's products easier to discover online while connecting digital browsing with physical-store purchasing.
+
+The products I would prioritize are customizable gift baskets and seasonal gift-oriented products. Gift baskets are especially important because they can combine products such as honey, jams, sauces, fresh produce, baked goods, and other specialty items into a more valuable purchase. Seasonal bundles should also be promoted around holidays and special occasions because customers are more likely to actively search for gift ideas during these periods. Product titles, descriptions, images, pricing, and availability should clearly communicate the products' local, seasonal, and CPP Farm Store value.
+
+For campaign strategy, Performance Max appears to be the strongest approach for the broader campaign because it can support an omnichannel retail objective and reach customers across multiple Google surfaces. This is particularly useful for CPP Farm Store because the campaign should not only encourage online purchases. It should also support customers who want to browse online and then visit the store or use pickup. Product-focused Shopping activity can help customers discover specific products, while Performance Max can support a broader customer journey and optimize toward the campaign's selected conversion goals.
+
+The campaign should connect Google Search and Shopping with the Shopify website, email, Instagram, Facebook, and in-store or pickup experiences. Google can capture customers during high-intent gift searches, while Shopify should provide clear product information, gift-basket options, pricing, and pickup details. Email and social media can reinforce seasonal promotions and remind customers about upcoming holidays and occasions. This creates a consistent omnichannel journey from discovery to purchase and fulfillment.
+
+The most important KPIs should include website visits, product-page views, click-through rate (CTR), add-to-cart rate, conversion rate, pickup orders, in-store visits, campaign revenue, and return on ad spend (ROAS). Email sign-ups and repeat purchase rate should also be monitored because they help measure longer-term customer engagement. These metrics should be connected to the campaign objectives rather than evaluated independently.
+
+What I learned can be applied directly to our Campaign Plan, Creative Brief, and Dashboard. The Campaign Plan can use the retail objective and Performance Max strategy to define the paid-media approach. The Creative Brief can emphasize seasonal gift baskets, local products, convenience, and clear calls to action. The Dashboard can organize KPIs by the customer journey, showing whether Google activity generates product interest, website engagement, purchases, pickup or store activity, and repeat engagement. Overall, the modules reinforced the importance of selecting products, channels, conversion goals, and measurement strategies that work together rather than treating each marketing activity separately.
+
+## Appendix
+
+### GitHub Repository: 
+
+### GitHub Pages: 
